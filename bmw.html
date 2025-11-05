@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/global/menu-rodape.css">
+    <title>MotoBase</title>
+</head>
+<body>
+
+
+
+<style>
+
+
+
+.categoria {
+  padding: 40px 0;
+  text-align: center;
+}
+.cards-container {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 45px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  width: 15rem; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 150px; 
+  object-fit: cover; 
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  overflow: hidden;        
+  height: 4.5em;           
+  line-height: 1.5em;      
+  word-wrap: break-word;    
+  display: block;           
+}
+
+
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+
+.logo-bmw {
+  display: block;
+  margin: 0 auto 20px auto; 
+  max-width: 120px; 
+  height: auto; 
+}
+
+
+</style>
+
+<style>
+
+
+
+.custom-header {
+    background-color: #212529; 
+    color: #fff; 
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header-content {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.header-content .logo {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem; 
+}
+
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+
+.header-nav .dropdown-toggle {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.header-nav .dropdown-menu {
+    background-color: #212529; 
+}
+
+.header-nav .dropdown-item {
+    color: #fff;
+}
+
+.header-nav .dropdown-item:hover {
+    background-color: #343a40; 
+}
+
+
+.welcome-banner {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome-banner h1 {
+    font-size: 2.0rem; 
+    margin-bottom: 10px;
+    font-weight: bold; 
+}
+
+.welcome-banner p {
+    font-size: 1.1rem;
+    color: #ccc; 
+}
+
+
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0; 
+}
+
+
+main {
+    flex: 1; 
+}
+
+
+.custom-footer {
+    width: 100%;
+    background-color: #212529;
+    color: #fff;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+</style>
+
+
+
+
+<header class="custom-header">
+    <div class="container-fluid header-content">
+        <div class="logo">
+            MotoBase Brasil
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            
+             <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Categorias
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Motos Urbanas / Populares</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Street / Naked</a></li>
+                    <li><a class="dropdown-item" href="marca-bmw.html">Scooter</a></li>
+                </ul>
+            </div>
+
+
+            <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Marcas
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Honda</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Yamaha</a></li>
+                    <li><a class="dropdown-item" href="bmw.html">BMW</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <div class="welcome-banner">
+        <h1 class="display-4 fw-bold">Bem-vindo ao Guia de Motos do Brasil</h1>
+        <p class="lead">Encontre informações sobre motos por categoria, marca e muito mais!</p>
+    </div>
+</header>
+
+
+<section class="categoria Street / Naked">
+
+
+ <img src="assets/images/BMW.png" class="logo-bmw" alt="Logo BMW">
+
+
+
+  <h2 class="text-center">Street / Naked</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/BNW/BMW G 310 R.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW G 310 R</h5>
+        <p class="card-text">313cc, 34cv, ideal para começar com a marca.</p>
+        <a href="" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW F 900 R.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BMW F 900 R</h5>
+        <p class="card-text">895cc, cerca de 90cv no Brasil, naked mais potente.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW S 1000 R.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BMW S 1000 R</h5>
+        <p class="card-text">naked esportiva de alta performance</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/bmw r 1000 rr.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BMW R 1000 rr</h5>
+        <p class="card-text">naked esportiva de alta performance</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="categoria Adventure / Off-Road">
+
+  <h2 class="text-center">Adventure / Off-Road</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/BNW/BMW R 1250 GS.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW R 1250 GS</h5>
+        <p class="card-text">já líder de vendas entre big trails no Brasil.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW R 1200 GS.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW R 1200 GS</h5>
+        <p class="card-text">Motor potente, chassi preparado para cargas e acessórios, prática para longo alcance.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW F 850 GS.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW F 850 GS</h5>
+        <p class="card-text">cilindrada intermediária, bom compromisso entre estrada e aventura</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW G 310 GS.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW G 310 GS</h5>
+        <p class="card-text">entrada no mundo GS, 313cc – ainda aparece como vendida no Brasil.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="categoria Scooter">
+
+ 
+
+  <h2 class="text-center">Scooter</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/BNW/BMW C 400 X.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW C 400 X</h5>
+        <p class="card-text">vendida no Brasil, motor 350cc, foco urbano.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW C 400 GT.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW C 400 GT</h5>
+        <p class="card-text">versão “GT” da C400 para cidade + confortos extras</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW CE 04.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW CE 04</h5>
+        <p class="card-text">scooter elétrica da BMW, mobilidade urbana.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/BNW/BMW C 650 GT.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">BMW C 650 GT</h5>
+        <p class="card-text">modelo maior de scooter da BMW.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+
+<footer class="custom-footer bg-dark text-white text-center p-3">
+    <p>&copy; 2025 - MotoBase Brasil</p>
+</footer>
+<script src="assets/js/alerta.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

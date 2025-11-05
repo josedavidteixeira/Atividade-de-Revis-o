@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/global/menu-rodape.css">
+    <title>MotoBase</title>
+</head>
+<body>
+
+
+
+
+
+
+<style>
+
+
+.categoria {
+  padding: 40px 0;
+  text-align: center;
+}
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  width: 15rem; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 150px; 
+  object-fit: cover; 
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  overflow: hidden;
+  height: 4.5em;           
+  line-height: 1.5em;     
+  word-wrap: break-word;  
+  display: block;           
+}
+
+
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+</style>
+
+<style>
+
+
+
+.custom-header {
+    background-color: #212529; 
+    color: #fff; 
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header-content {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 30px; 
+    width: 100%;
+}
+
+.header-content .logo {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem; 
+}
+
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+.header-nav .dropdown-toggle {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.header-nav .dropdown-menu {
+    background-color: #212529;
+}
+
+.header-nav .dropdown-item {
+    color: #fff;
+}
+
+.header-nav .dropdown-item:hover {
+    background-color: #343a40; 
+}
+
+
+.welcome-banner {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome-banner h1 {
+    font-size: 2.0rem; 
+    margin-bottom: 10px;
+    font-weight: bold; 
+}
+
+.welcome-banner p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+
+main {
+    flex: 1; 
+}
+
+
+.custom-footer {
+    width: 100%;
+    background-color: #212529;
+    color: #fff;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+</style>
+
+
+
+
+<header class="custom-header">
+    <div class="container-fluid header-content">
+        <div class="logo">
+            MotoBase Brasil
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+           
+             <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Categorias
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Motos Urbanas / Populares</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Street / Naked</a></li>
+                    <li><a class="dropdown-item" href="marca-bmw.html">Scooter</a></li>
+                </ul>
+            </div>
+
+
+            <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Marcas
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Honda</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Yamaha</a></li>
+                    <li><a class="dropdown-item" href="bmw.html">BMW</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <div class="welcome-banner">
+        <h1 class="display-4 fw-bold">Bem-vindo ao Guia de Motos do Brasil</h1>
+        <p class="lead">Encontre informações sobre motos por categoria, marca e muito mais!</p>
+    </div>
+</header>
+
+
+<section class="categoria mais-vendidas">
+  
+
+  <h2 class="text-center">Mais vendidas</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/160.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Honda CG 160</h5>
+        <p class="card-text">lidera com vendas acumuladas de ~224.750 unidades no 1º semestre de 2025 </p>
+        <a href="vr-mas.html" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda Biz.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Honda Biz</h5>
+        <p class="card-text">segunda colocada no 1º semestre, com ~131.151 unidades vendidas.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda Pop 110i.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Honda Pop 110i</h5>
+        <p class="card-text">terceira no 1º semestre, ~113.863 unidades.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda NXR 160 Bros.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Honda NXR 160 Bros</h5>
+        <p class="card-text">em quarto lugar no 1º semestre, ~91.943 unidades.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="categoria mais-baratas">
+
+  <h2 class="text-center">Mais Baratas</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/Honda Pop 110i.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Honda Pop 110i</h5>
+        <p class="card-text">Modelo econômico com preço médio de R$ 9.500.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Yamaha Factor.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Yamaha Factor</h5>
+        <p class="card-text">Boa opção de entrada, preço médio de R$ 10.200.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda CG 125.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Honda CG 125</h5>
+        <p class="card-text">Preço acessível, cerca de R$ 10.500.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Shineray Free 150 EFI.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Shineray Free 150 EFI</h5>
+        <p class="card-text">preço ainda baixo para a cilindrada, cerca de R$ R$ 12.990.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="categoria mais-econômicas">
+
+  <h2 class="text-center">Mais-Econômicas</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="assets/images/Haojue NEX 115.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Haojue NEX 115</h5>
+        <p class="card-text">Consumo estimado de 75 km/l no ciclo WMTC.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda Biz.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Honda Biz</h5>
+        <p class="card-text">Consumo estimado de 62,8 km/l.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Honda Pop 110i.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Honda Pop 110i</h5>
+        <p class="card-text">Consumo estimado em torno de 49,1 km/l.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/Yamaha Factor.png" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Yamaha Factor</h5>
+        <p class="card-text">Consumo estimado em torno de 40-45 km/l para a categoria.</p>
+        <a href="#" class="btn btn-primary">Ver modelo</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+
+<footer class="custom-footer bg-dark text-white text-center p-3">
+    <p>&copy; 2025 - MotoBase Brasil</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

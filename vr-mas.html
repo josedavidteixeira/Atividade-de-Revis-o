@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>MotoBase</title>
+</head>
+<body>
+
+
+<style>
+
+
+.custom-header {
+    background-color: #212529; 
+    color: #fff; 
+    min-height: 200px; 
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header-content {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 30px; 
+    width: 100%;
+}
+
+.header-content .logo {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem; 
+}
+
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+
+.header-nav .dropdown-toggle {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.header-nav .dropdown-menu {
+    background-color: #212529;  
+}
+
+.header-nav .dropdown-item {
+    color: #fff;
+}
+
+.header-nav .dropdown-item:hover {
+    background-color: #343a40;
+}
+
+
+.welcome-banner {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome-banner h1 {
+    font-size: 2.0rem; 
+    margin-bottom: 10px;
+    font-weight: bold; 
+}
+
+.welcome-banner p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0; 
+}
+
+
+main {
+    flex: 1;
+}
+
+
+.custom-footer {
+    width: 100%;
+    background-color: #212529;
+    color: #fff;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+.moto-header {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.moto-header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.moto-header p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.moto-header img {
+    max-width: 3000px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+</style>
+
+    
+<header class="custom-header">
+    <div class="container-fluid header-content">
+        <div class="logo">
+            MotoBase Brasil
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+
+            <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Categorias
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Motos Urbanas / Populares</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Street / Naked</a></li>
+                    <li><a class="dropdown-item" href="marca-bmw.html">Scooter</a></li>
+                </ul>
+            </div>
+
+            <div class="dropdown d-inline">
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    Marcas
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                    <li><a class="dropdown-item" href="marca-honda.html">Honda</a></li>
+                    <li><a class="dropdown-item" href="marca-yamaha.html">Yamaha</a></li>
+                    <li><a class="dropdown-item" href="bmw.html">BMW</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <div class="welcome-banner">
+        <h1 class="display-4 fw-bold">Bem-vindo ao Guia de Motos do Brasil</h1>
+        <p class="lead">Encontre informações sobre motos por categoria, marca e muito mais!</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="moto-header">
+        <h1>Honda CG 160</h1>
+        <p>Uma das motos mais vendidas e populares do Brasil.</p>
+        <img src="assets/images/160.png" alt="Honda CG 160">
+    </div>
+
+    <section class="moto-info mb-5">
+        <h2 class="text-center mb-3">Especificações Técnicas</h2>
+        <table class="table table-striped specs-table">
+            <tbody>
+                <tr><th>Motor</th><td>Monocilíndrico, 162,7 cc, 4 tempos, arrefecido a ar</td></tr>
+                <tr><th>Potência</th><td>15,1 cv a 8.000 rpm</td></tr>
+                <tr><th>Torque</th><td>1,48 kgf.m a 6.000 rpm</td></tr>
+                <tr><th>Transmissão</th><td>5 marchas</td></tr>
+                <tr><th>Suspensão</th><td>Dianteira: telescópica / Traseira: dupla amortecida</td></tr>
+                <tr><th>Freios</th><td>Dianteiro: disco / Traseiro: tambor</td></tr>
+                <tr><th>Pneus</th><td>Dianteiro: 80/100-17 | Traseiro: 90/90-17</td></tr>
+                <tr><th>Capacidade do tanque</th><td>16,1 litros</td></tr>
+                <tr><th>Peso</th><td>138 kg</td></tr>
+                <tr><th>Consumo médio</th><td>aprox. 40-45 km/l</td></tr>
+                <tr><th>Preço médio</th><td>R$ 13.000 - R$ 14.500 (dependendo da versão)</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="moto-additional mb-5">
+        <h2 class="text-center mb-3">Recursos e Características</h2>
+        <ul class="list-group list-group-flush text-center">
+            <li class="list-group-item">Partida elétrica e pedal</li>
+            <li class="list-group-item">Iluminação dianteira e traseira em halogênio</li>
+            <li class="list-group-item">Painel analógico com indicador de combustível</li>
+            <li class="list-group-item">Disponível em cores: Vermelho, Preto, Azul</li>
+            <li class="list-group-item">Garantia de fábrica: 3 anos</li>
+        </ul>
+    </section>
+
+   
+    
+
+</main>
+
+<footer class="custom-footer bg-dark text-white text-center p-3">
+    <p>&copy; 2025 - MotoBase Brasil</p>
+</footer>
+<script src="assets/js/alerta.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
